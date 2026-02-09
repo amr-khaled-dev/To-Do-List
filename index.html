@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kasper - A modern web template">
+    <meta name="author" content="Amr Khaled">
+    <title>To Do List</title>
+    <!-- Font Awesome Library -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- Render All Elements Normally -->
+    <link rel="stylesheet" href="css/normalize.css">
+    <!-- Main CSS File -->
+    <link rel="stylesheet" href="css/toDoList.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Start Container -->
+    <div class="container" id="container">
+        <div class="toDoApp" id="toDoApp">
+            <h2 class="mainTitle" id="mainTitle">To-Do List
+                <i class="fa-solid fa-list-check" style="color: orangered;"></i>
+            </h2>
+            <div class="row" id="row">
+                <input type="text" class="taskInput" id="taskInput" placeholder="Add a new task...">
+                <button type="submit" class="addTaskBtn" id="addTaskBtn">Add</button>
+            </div>
+            <div id="errorMsg" class="error"></div>
+            <div class="filterSelect" id="filterSelect">
+                <div>
+                    <input type="radio" name="filter" id="all" value="all" checked>
+                    <label for="all">All</label>
+                </div>
+                <div>
+                    <input type="radio" name="filter" id="completed" value="completed">
+                    <label for="completed">Completed</label>
+                </div>
+                <div>
+                    <input type="radio" name="filter" id="uncompleted" value="uncompleted">
+                    <label for="uncompleted">Uncompleted</label>
+                </div>
+            </div>
+            <button type="button" class="clearTasksBtn" id="clearTasksBtn">Clear All Tasks</button>
+            <p class="counter" id="counter"></p>
+            <ul class="tasksList" id="tasksList">
+                <!-- Tasks will be added here dynamically -->
+            </ul>
+            <div id="undoToast" class="undo-toast">
+                Task deleted
+                <button id="undoBtn">Undo</button>
+            </div>
+        </div>
+    </div>
+    <!-- End Container -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
